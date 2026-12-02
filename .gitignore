@@ -1,0 +1,25 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# Compiled objects and compiler-generated files
+*.o
+*.obj
+*.d
+*.su
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.class
+
+# Firmware and linker output
+*.elf
+*.out
+*.bin
+*.hex
+*.uf2
+*.map
+*.list
