@@ -3,7 +3,7 @@ Le projet Station Météo vise à mettre en œuvre une station météo et de la 
 
 ### 📫 Lien OneDrive 
 
-- OneDrive: [SM](https://reseaueseo-my.sharepoint.com/:f:/r/personal/affolabiblaise_hounsou_reseau_eseo_fr/Documents/Pi%C3%A8ces%20jointes?d=wa1d01e500fc94594bf2e7317bd666c41&csf=1&web=1&e=hVcmPp)
+- OneDrive: [SM](https://reseaueseo-my.sharepoint.com/:f:/g/personal/affolabiblaise_hounsou_reseau_eseo_fr/IgCm2Gis4wD0RLxghTjzrdLXAQAXPAn15uTDaCsgU4LXZpU?e=iUzoWR)
 
 ### Objectifs et prochaines étapes de ce projets (liste non exhaustive) :
 -	Lire les ressources et s’imprégner de l’existant
@@ -19,4 +19,5 @@ Le projet Station Météo vise à mettre en œuvre une station météo et de la 
 
 
 
-
+---
+⭐ *Feel free to check out our repositories and don't hesitate to reach out!*
