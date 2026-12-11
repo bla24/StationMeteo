@@ -24,3 +24,6 @@ Release/
 *.map
 *.list
 *.xml
+
+# MacOS specific files
+.DS_Store
