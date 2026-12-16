@@ -27,3 +27,11 @@ Release/
 
 # MacOS specific files
 .DS_Store
+
+# Dépendances Node.js
+/agriwea/node_modules/
+/agriwea/package-lock.json
+
+#Fichiers metadata
+.metadata
+/Balise_V3/.metadata
