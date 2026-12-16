@@ -35,3 +35,6 @@ Release/
 #Fichiers metadata
 .metadata
 /Balise_V3/.metadata
+
+# Fichier .env
+/agriwea/.env
